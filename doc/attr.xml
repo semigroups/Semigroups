@@ -1278,9 +1278,15 @@ Error, the semigroup is not finite]]></Example>
     <Item>
     <Ref Prop="IsReesZeroMatrixSemigroupElement" BookName="ref"/>.
     </Item>
+<<<<<<< HEAD
     <Mark>elements of a free band</Mark>
     <Item>
     <Ref Prop="IsFreeBandElement"/>.
+=======
+    <Mark>elements of Rees matrix semigroups</Mark>
+    <Item>
+    <Ref Prop="IsReesMatrixSemigroupElement" BookName="ref"/>.
+>>>>>>> 054adde2 (OnePseudoInverse for Rees Matrix Semigroups)
     </Item>
     </List>
 
