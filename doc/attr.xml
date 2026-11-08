@@ -1288,6 +1288,10 @@ Error, the semigroup is not finite]]></Example>
     <Ref Prop="IsReesMatrixSemigroupElement" BookName="ref"/>.
 >>>>>>> 054adde2 (OnePseudoInverse for Rees Matrix Semigroups)
     </Item>
+    <Mark>Boolean Matrices</Mark>
+    <Item>
+    <Ref Prop="IsBooleanMat"/>.
+    </Item>
     </List>
 
     See also <Ref Oper="OneInverseOfSemigroupElement"/>.
