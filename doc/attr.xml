@@ -1206,7 +1206,7 @@ gap> GeneratorsSmallest(T);
 
 <#GAPDoc Label="OneInverseOfSemigroupElement">
 <ManSection>
-  <Oper Name="OneInverseOfSemigroupElement" Arg="x[, S]"/>
+  <Oper Name="OneInverseOfSemigroupElement" Arg="S, x"/>
   <Returns> One inverse of an element of a semigroup or <K>fail</K>.</Returns>
   <Description>
     <C>OneInverseOfSemigroupElement</C> returns one inverse of the element
@@ -1216,13 +1216,6 @@ gap> GeneratorsSmallest(T);
     An <E>inverse</E> of an element <A>x</A> in a semigroup <A>S</A> is an
     element <C>y</C> of <A>S</A> such that <C><A>x</A> * y * <A>x</A> =
     <A>x</A></C> and <C>y * <A>x</A> * y = <A>y</A></C>.
-
-    Note: The arguments can be inserted in either order [semigroup, element] or
-    [element, semigroup], because the function was originally defined to only
-    work on 2 arguments in the first of these orders which was incompatible
-    with the new optional argument definition but was kept to preserve
-    previosuly written code, to see what methods the function is defined on one
-    argument for see OnePseudoInverseOfSemigroupElement
 
     See also <Ref Oper="OnePseudoInverseOfSemigroupElement"/>.
 
@@ -1247,20 +1240,19 @@ Error, the semigroup is not finite]]></Example>
 
 <#GAPDoc Label="OnePseudoInverseOfSemigroupElement">
 <ManSection>
-  <Oper Name="OnePseudoInverseOfSemigroupElement" Arg="x[, S]"/>
+  <Oper Name="OnePseudoInverseOfSemigroupElement" Arg="x"/>
   <Returns> One pseudo-inverse of an element of a semigroup.</Returns>
   <Description>
     <C>OnePseudoInverseOfSemigroupElement</C> returns one pseudo-inverse of the
-    element <A>x</A>, within the semigroup <A>S</A> if given or within an 
-    assumed semigroup. If the element has no inverse, in <A>S</A> if given or
-    in the assumed semigroup if S is not given it returns <K>fail</K>.<P/>
+    element <A>x</A>. This is an element of the same type as <A>x</A> belonging
+    to some semigroup or monoid containing <A>x</A>.
+    <P/>
 
     An <E>pseudo-inverse</E> of an element <A>x</A> is an element <C>y</C> such
     that <C><A>x</A> * y * <A>x</A> = <A>x</A></C>.
     <P/>
 
-    Methods for function on one argument are installed for this operation for 
-    the following types of elements:
+    Methods are installed for this operation for the following types of elements:
     <List>
     <Mark>transformations</Mark>
     <Item>
@@ -1286,30 +1278,9 @@ Error, the semigroup is not finite]]></Example>
     <Item>
     <Ref Prop="IsReesZeroMatrixSemigroupElement" BookName="ref"/>.
     </Item>
-<<<<<<< HEAD
-<<<<<<< HEAD
-    <Mark>elements of a free band</Mark>
-    <Item>
-    <Ref Prop="IsFreeBandElement"/>.
-=======
-=======
-    <Mark>elements of Rees 0-matrix semigroups (not over a group)</Mark>
-    <Item>
-    <Ref Prop="IsReesZeroMatrixSemigroupElement" BookName="ref"/>.
-    </Item>
->>>>>>> 6a669165 (fixing documentation)
     <Mark>elements of Rees matrix semigroups</Mark>
     <Item>
     <Ref Prop="IsReesMatrixSemigroupElement" BookName="ref"/>.
->>>>>>> 054adde2 (OnePseudoInverse for Rees Matrix Semigroups)
-    </Item>
-    <Mark>Boolean Matrices</Mark>
-    <Item>
-    <Ref Prop="IsBooleanMat"/>.
-    </Item>
-    <Mark>FreeBands</Mark>
-    <Item>
-    <Ref Prop="IsFreeBandElement"/>.
     </Item>
     </List>
 
