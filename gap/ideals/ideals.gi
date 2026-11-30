@@ -440,3 +440,24 @@ function(I, x)
   fi;
   return ForAll(gens, g -> g * x = x and x * g = x);
 end);
+
+InstallMethod(NumberOfSemigroupIdeals, "For a finite semigroup",
+[IsSemigroup and IsFinite], function(S)
+local G;
+    G := DigraphTransitiveClosure(PartialOrderOfDClasses(S));
+    return Length(DigraphIndependentSets(G));
+end);
+
+InstallMethod(NumberOfLeftSemigroupIdeals, "For a finite semigroup",
+[IsSemigroup and IsFinite], function(S)
+local G;
+    G := DigraphTransitiveClosure(PartialOrderOfLClasses(S));
+    return Length(DigraphIndependentSets(G));
+end);
+
+InstallMethod(NumberOfRightSemigroupIdeals, "For a finite semigroup",
+[IsSemigroup and IsFinite], function(S)
+local G;
+    G := DigraphTransitiveClosure(PartialOrderOfRClasses(S));
+    return Length(DigraphIndependentSets(G));
+end);
