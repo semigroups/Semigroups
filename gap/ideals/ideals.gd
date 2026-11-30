@@ -43,3 +43,7 @@ DeclareAttribute("SupersemigroupOfIdeal", IsSemigroupIdeal);
 InstallTrueMethod(IsSemigroup, IsSemigroupIdeal);
 
 DeclareAttribute("Ideals", IsSemigroup);
+
+DeclareOperation("NumberOfSemigroupIdeals",[IsSemigroup and IsFinite]);
+DeclareOperation("NumberOfLeftSemigroupIdeals",[IsSemigroup and IsFinite]);
+DeclareOperation("NumberOfRightSemigroupIdeals",[IsSemigroup and IsFinite]);

@@ -8,7 +8,7 @@
 #############################################################################
 ##
 
-#@local A, I, J, S, T, acting, ideals, regular, x, y, z
+#@local A, B, C, I, J, S, T, acting, ideals, regular, x, y, z
 gap> START_TEST("Semigroups package: standard/ideals/ideals.tst");
 gap> LoadPackage("semigroups", false);;
 
@@ -374,6 +374,26 @@ true
 # SemigroupIdeal bad input
 gap> SemigroupIdeal("bananas", "bananas");
 Error, the 1st argument is not a semigroup
+
+#NumberOfSemirgoupIdeals, NumberOfLeftSemigroupIdeals, NumberOfRightSemigroupIdeals
+gap> A := BooleanMat([[1,0,1,0],[0,1,1,0],[0,1,1,1],[0,1,0,1]]);      
+Matrix(IsBooleanMat, [[1, 0, 1, 0], [0, 1, 1, 0], [0, 1, 1, 1], [0, 1, 0, 1]])
+gap> B := BooleanMat([[1,1,1,0],[1,1,0,1],[1,0,0,0],[1,1,0,1]]);
+Matrix(IsBooleanMat, [[1, 1, 1, 0], [1, 1, 0, 1], [1, 0, 0, 0], [1, 1, 0, 1]])
+gap> C := BooleanMat([[0,0,0,0],[1,1,1,1],[1,1,0,0],[0,0,0,1]]);
+Matrix(IsBooleanMat, [[0, 0, 0, 0], [1, 1, 1, 1], [1, 1, 0, 0], [0, 0, 0, 1]])
+gap> S := Semigroup(A,B,C);
+<semigroup of 4x4 boolean matrices with 3 generators>
+gap> NumberOfSemigroupIdeals(S);
+261
+gap> NumberOfLeftSemigroupIdeals(S);
+1337
+gap> NumberOfRightSemigroupIdeals(S); 
+1729
+gap> NumberOfSemigroupIdeals(SymmetricGroup(3));
+1
+gap> NumberOfRightSemigroupIdeals(RightZeroSemigroup(3));
+6
 
 #
 gap> SEMIGROUPS.StopTest();
