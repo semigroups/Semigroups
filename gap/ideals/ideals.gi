@@ -444,20 +444,33 @@ end);
 InstallMethod(NumberOfSemigroupIdeals, "For a finite semigroup",
 [IsSemigroup and IsFinite], function(S)
 local G;
-    G := DigraphTransitiveClosure(PartialOrderOfDClasses(S));
-    return Length(DigraphIndependentSets(G));
+  if IsGroup(S) then
+    return 1;
+  fi;
+  G := DigraphTransitiveClosure(PartialOrderOfDClasses(S));
+  return Length(DigraphIndependentSets(G));
 end);
 
 InstallMethod(NumberOfLeftSemigroupIdeals, "For a finite semigroup",
 [IsSemigroup and IsFinite], function(S)
 local G;
-    G := DigraphTransitiveClosure(PartialOrderOfLClasses(S));
-    return Length(DigraphIndependentSets(G));
+  if IsGroup(S) then
+    return 1;
+  elif IsLeftZeroSemigroup(S) then
+    return Factorial(Size(S));
+  fi;
+  G := DigraphTransitiveClosure(PartialOrderOfLClasses(S));
+  return Length(DigraphIndependentSets(G));
 end);
 
 InstallMethod(NumberOfRightSemigroupIdeals, "For a finite semigroup",
 [IsSemigroup and IsFinite], function(S)
 local G;
-    G := DigraphTransitiveClosure(PartialOrderOfRClasses(S));
-    return Length(DigraphIndependentSets(G));
+  if IsGroup(S) then
+    return 1;
+  elif IsRightZeroSemigroup(S) then
+    return Factorial(Size(S));
+  fi;
+  G := DigraphTransitiveClosure(PartialOrderOfRClasses(S));
+  return Length(DigraphIndependentSets(G));
 end);

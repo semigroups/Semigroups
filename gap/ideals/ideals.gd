@@ -44,6 +44,6 @@ InstallTrueMethod(IsSemigroup, IsSemigroupIdeal);
 
 DeclareAttribute("Ideals", IsSemigroup);
 
-DeclareOperation("NumberOfIdeals",[IsSemigroup and IsFinite]);
-DeclareOperation("NumberOfLeftIdeals",[IsSemigroup and IsFinite]);
-DeclareOperation("NumberOfRightIdeals",[IsSemigroup and IsFinite]);
+DeclareOperation("NumberOfSemigroupIdeals",[IsSemigroup and IsFinite]);
+DeclareOperation("NumberOfLeftSemigroupIdeals",[IsSemigroup and IsFinite]);
+DeclareOperation("NumberOfRightSemigroupIdeals",[IsSemigroup and IsFinite]);
