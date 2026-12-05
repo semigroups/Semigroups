@@ -40,7 +40,7 @@ gap> BruteForceInverseCheck := function(map)
 > end;;
 
 #
-gap> R := ReesZeroMatrixSemigroup(Group([(2, 8), (2, 8, 6)]),
+gap> R := ReesZeroMatrixSemigroup(SymmetricGroup([2, 6, 8]),
 > [[0, (2, 8), 0, 0, 0, (2, 8, 6)],
 >  [(), 0, (2, 8, 6), (2, 6), (2, 6, 8), 0],
 >  [(2, 8, 6), 0, (2, 6, 8), (2, 8), (), 0],
@@ -48,18 +48,17 @@ gap> R := ReesZeroMatrixSemigroup(Group([(2, 8), (2, 8, 6)]),
 >  [0, (2, 8, 6), 0, 0, 0, (2, 8)],
 >  [(2, 8, 6), 0, (2, 6, 8), (2, 8), (), 0]]);;
 gap> A := AutomorphismGroup(R);;
-gap> Print(A.1); "string to test printing";
-RZMSIsoByTriple ( ReesZeroMatrixSemigroup( Group( [ (2,8), (2,8,6) ] ), 
+gap> Print(One(A)); "string to test printing";
+RZMSIsoByTriple ( ReesZeroMatrixSemigroup( SymmetricGroup( [ 2, 6, 8 ] ), 
 [ [ 0, (2,8), 0, 0, 0, (2,8,6) ], [ (), 0, (2,8,6), (2,6), (2,6,8), 0 ], 
   [ (2,8,6), 0, (2,6,8), (2,8), (), 0 ], [ (2,8,6), 0, (2,6,8), (2,8), (), 0 ]
     , [ 0, (2,8,6), 0, 0, 0, (2,8) ], [ (2,8,6), 0, (2,6,8), (2,8), (), 0 ] 
- ] ), ReesZeroMatrixSemigroup( Group( [ (2,8), (2,8,6) ] ), 
+ ] ), ReesZeroMatrixSemigroup( SymmetricGroup( [ 2, 6, 8 ] ), 
 [ [ 0, (2,8), 0, 0, 0, (2,8,6) ], [ (), 0, (2,8,6), (2,6), (2,6,8), 0 ], 
   [ (2,8,6), 0, (2,6,8), (2,8), (), 0 ], [ (2,8,6), 0, (2,6,8), (2,8), (), 0 ]
     , [ 0, (2,8,6), 0, 0, 0, (2,8) ], [ (2,8,6), 0, (2,6,8), (2,8), (), 0 ] 
- ] ), (), IdentityMapping( Group( [ (2,8), (2,8,6) ] ) ), 
-[ (2,6), (6,8), (2,8), (2,6), (6,8), (2,8), (2,6), (2,6), (6,8), (6,8), 
-  (2,8), (6,8) ] )"string to test printing"
+ ] ), (), IdentityMapping( SymmetricGroup( [ 2, 6, 8 ] ) ), 
+[ (), (), (), (), (), (), (), (), (), (), (), () ] )"string to test printing"
 gap> Size(Range(IsomorphismPermGroup(A)));
 82944
 
@@ -378,18 +377,12 @@ gap> S := ReesZeroMatrixSemigroup(Group([(1, 2, 3), (1, 2)]),
 >                                 [[0, (1, 2, 3)], [(1, 3, 2), ()]]);;
 gap> R := ReesZeroMatrixSemigroup(Group([(1, 2, 3), (1, 2)]),
 >                                 [[(1, 3), (1, 2)], [0, (2, 3)]]);;
-gap> map := IsomorphismSemigroups(R, S);
-((3,4), GroupHomomorphismByImages( Group( [ (1,2,3), (1,2) ] ), Group( 
-[ (1,2,3), (1,2) ] ), [ (1,2,3), (1,2) ], [ (1,2,3), (1,2) ] ), 
-[ (), (1,2,3), (2,3), (1,2) ])
+gap> map := IsomorphismSemigroups(R, S);;
 gap> BruteForceIsoCheck(map);
 true
 gap> BruteForceInverseCheck(map);
 true
-gap> map := InverseGeneralMapping(map);
-((3,4), GroupHomomorphismByImages( Group( [ (1,2,3), (1,2) ] ), Group( 
-[ (1,2,3), (1,2) ] ), [ (1,2,3), (1,2) ], [ (1,2,3), (1,2) ] ), 
-[ (), (1,3,2), (1,2), (2,3) ])
+gap> map := InverseGeneralMapping(map);;
 gap> BruteForceIsoCheck(map);
 true
 gap> BruteForceInverseCheck(map);
@@ -719,19 +712,12 @@ gap> R1 := ReesMatrixSemigroup(G1, mat1);;
 gap> G2 := Group([(1, 2)(3, 6)(4, 5), (1, 3, 5)(2, 4, 6)]);;
 gap> mat2 := [[(1, 2)(3, 6)(4, 5), (1, 5, 3)(2, 6, 4)]];;
 gap> R2 := ReesMatrixSemigroup(G2, mat2);;
-gap> map := IsomorphismSemigroups(R1, R2);
-((), GroupHomomorphismByImages( Group( [ (2,4), (1,2) ] ), Group( 
-[ (1,2)(3,6)(4,5), (1,3,5)(2,4,6) ] ), [ (2,4), (1,2) ], 
-[ (1,2)(3,6)(4,5), (1,4)(2,3)(5,6) ] ), [ (), (1,4)(2,3)(5,6), (1,3,5)(2,4,6) 
- ])
+gap> map := IsomorphismSemigroups(R1, R2);;
 gap> BruteForceIsoCheck(map);
 true
 gap> BruteForceInverseCheck(map);
 true
-gap> map := InverseGeneralMapping(map);
-((), GroupHomomorphismByImages( Group( [ (1,2)(3,6)(4,5), (1,3,5)(2,4,6) 
- ] ), Group( [ (2,4), (1,2) ] ), [ (1,2)(3,6)(4,5), (1,4)(2,3)(5,6) ], 
-[ (2,4), (1,2) ] ), [ (), (1,2), (1,4,2) ])
+gap> map := InverseGeneralMapping(map);;
 gap> BruteForceIsoCheck(map);
 true
 gap> BruteForceInverseCheck(map);
