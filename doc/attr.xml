@@ -1206,18 +1206,27 @@ gap> GeneratorsSmallest(T);
 
 <#GAPDoc Label="OneInverseOfSemigroupElement">
 <ManSection>
-  <Oper Name="OneInverseOfSemigroupElement" Arg="S, x"/>
+  <Oper Name="OneInverseOfSemigroupElement" Arg="x[, S]"/>
   <Returns> One inverse of an element of a semigroup or <K>fail</K>.</Returns>
   <Description>
     <C>OneInverseOfSemigroupElement</C> returns one inverse of the element
-    <C>x</C> in the semigroup <A>S</A> and returns <K>fail</K> if this
-    element has no inverse in <A>S</A>.<P/>
+    <C>x</C>, either in the semigroup <A>S</A> if given or in an assumed
+    semigroup, and returns <K>fail</K> if this element has no inverse
+    in the chosen context. <P/>
 
     An <E>inverse</E> of an element <A>x</A> in a semigroup <A>S</A> is an
     element <C>y</C> of <A>S</A> such that <C><A>x</A> * y * <A>x</A> =
     <A>x</A></C> and <C>y * <A>x</A> * y = <A>y</A></C>.
 
-    See also <Ref Oper="OnePseudoInverseOfSemigroupElement"/>.
+    Note: The function originally only admitted two arguments in the order
+    [semigroup, semigroup element], so both orders, [semigroup element, 
+    semigroup] and [semigroup, semigroup element], are allowed to avoid
+    invalidating code written with the previous version of the function.
+
+    Using two arguments works for any finite semigroup.
+    When using one argument it is defined for the same type of elements as
+    OnePseudoInverseOfSemigroupElement, see
+    <Ref Oper="OnePseudoInverseOfSemigroupElement"/>.
 
   <Example><![CDATA[
 gap> S := FullTransformationMonoid(4);
@@ -1228,7 +1237,7 @@ gap> OneInverseOfSemigroupElement(S, s);
 Transformation( [ 3, 1, 2, 2 ] )
 gap> e := IdentityTransformation;
 IdentityTransformation
-gap> OneInverseOfSemigroupElement(S, e);
+gap> OneInverseOfSemigroupElement(e, S);
 IdentityTransformation
 gap> F := FreeSemigroup(1);
 <free semigroup on the generators [ s1 ]>
@@ -1240,19 +1249,21 @@ Error, the semigroup is not finite]]></Example>
 
 <#GAPDoc Label="OnePseudoInverseOfSemigroupElement">
 <ManSection>
-  <Oper Name="OnePseudoInverseOfSemigroupElement" Arg="x"/>
+  <Oper Name="OnePseudoInverseOfSemigroupElement" Arg="x[, S]"/>
   <Returns> One pseudo-inverse of an element of a semigroup.</Returns>
   <Description>
-    <C>OnePseudoInverseOfSemigroupElement</C> returns one pseudo-inverse of the
-    element <A>x</A>. This is an element of the same type as <A>x</A> belonging
-    to some semigroup or monoid containing <A>x</A>.
-    <P/>
+    <C>OneInverseOfSemigroupElement</C> returns one pseudo-inverse of the
+    element <C>x</C>, either in the semigroup <A>S</A> if given or in an 
+    assumed semigroup, and returns <K>fail</K> if this element has no inverse
+    in the chosen context.<P/>
 
-    An <E>pseudo-inverse</E> of an element <A>x</A> is an element <C>y</C> such
-    that <C><A>x</A> * y * <A>x</A> = <A>x</A></C>.
-    <P/>
+    An <E>pseudo-inverse</E> of an element <A>x</A> in a semigroup <A>S</A> is 
+    an element <C>y</C> of <A>S</A> such that <C><A>x</A> * y * <A>x</A> =
+    <A>x</A></C>.
 
-    Methods are installed for this operation for the following types of elements:
+    Using two arguments works for any finite semigroup.
+    When using one argument methods are installed only for the following types
+    of elements:
     <List>
     <Mark>transformations</Mark>
     <Item>
@@ -1278,9 +1289,21 @@ Error, the semigroup is not finite]]></Example>
     <Item>
     <Ref Prop="IsReesZeroMatrixSemigroupElement" BookName="ref"/>.
     </Item>
-    <Mark>elements of a free band</Mark>
+    <Mark>FreeBands</Mark>
     <Item>
     <Ref Prop="IsFreeBandElement"/>.
+    </Item>
+    <Mark>elements of Rees 0-matrix semigroups (not over a group)</Mark>
+    <Item>
+    <Ref Prop="IsReesZeroMatrixSemigroupElement" BookName="ref"/>.
+    </Item>
+    <Mark>Boolean Matrices</Mark>
+    <Item>
+    <Ref Prop="IsBooleanMat"/>.
+    </Item>
+    <Mark>elements of Rees matrix semigroups</Mark>
+    <Item>
+    <Ref Prop="IsReesMatrixSemigroupElement" BookName="ref"/>.
     </Item>
     </List>
 

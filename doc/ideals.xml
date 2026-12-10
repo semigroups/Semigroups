@@ -187,3 +187,52 @@ gap> Ideals(S);
     </Description>
   </ManSection>
 <#/GAPDoc>
+
+
+<#GAPDoc Label="NumberOfSemigroupIdeals">
+  <ManSection>
+    <Attr Name = "NumberOfSemigroupIdeals" Arg = "S"/>
+    <Returns>The number of two sided ideals of a given semigroup</Returns>
+    <Description>
+      A two sided ideal of a semigroup <C>S<C/> is a subset <C>N<C/> of the
+      semigroup such that for all <C>x<C/> in <C>N<C/> and all <C>s<C/> in
+      <C>S<C/>, <C>s<C/> * <C>x<C/> and <C>x<C/> * <C>s<C/> are elements of N.
+      The function returns the total number of two sided ideals without
+      computing them.
+<Example>
+<![CDATA[
+gap> NumberOfSemigroupIdeals(FullTransformationMonoid(3));
+3]]></Example> </Description> </ManSection>
+<#/GAPDoc>
+
+<#GAPDoc Label="NumberOfLeftSemigroupIdeals">
+  <ManSection>
+    <Attr Name = "NumberOfLeftSemigroupIdeals" Arg = "S"/>
+    <Returns>The number reft ideals of a given semigroup</Returns>
+    <Description>
+      A left ideal of a semigroup <C>S<C/> is a subset <C>N<C/> of the
+      semigroup such that for all <C>x<C/> in <C>N<C/> and all <C>s<C/> in
+      <C>S<C/>, <C>s<C/> * <C>x<C/> is an element of N.
+      The function returns the total number of left sided ideals without
+      computing them.
+<Example>
+<![CDATA[
+gap> NumberOfLeftSemigroupIdeals(FullTransformationMonoid(3));
+18]]></Example> </Description> </ManSection>
+<#/GAPDoc>
+
+<#GAPDoc Label="NumberOfRightSemigroupIdeals">
+  <ManSection>
+    <Attr Name = "NumberOfRightSemigroupIdeals" Arg = "S"/>
+    <Returns>The number right ideals of a given semigroup</Returns>
+    <Description>
+      A right ideal of a semigroup <C>S<C/> is a subset <C>N<C/> of the
+      semigroup such that for all <C>x<C/> in <C>N<C/> and all <C>s<C/> in
+      <C>S<C/>, <C>x<C/> * <C>s<C/> is an element of N.
+      The function returns the total number of right sided ideals without
+      computing them.
+<Example>
+<![CDATA[
+gap> NumberOfLeftSemigroupIdeals(FullTransformationMonoid(3));
+9]]></Example> </Description> </ManSection>
+<#/GAPDoc>
