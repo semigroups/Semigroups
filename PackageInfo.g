@@ -34,8 +34,8 @@ _STANDREWSCS := Concatenation(["Jack Cole Building, North Haugh, ",
 SetPackageInfo(rec(
 PackageName := "Semigroups",
 Subtitle := "A package for semigroups and monoids",
-Version := "5.7.1",
-Date := "11/11/2026",  # dd/mm/yyyy format
+Version := "5.8.0",
+Date := "14/12/2026",  # dd/mm/yyyy format
 License := "GPL-3.0-or-later",
 
 ArchiveFormats := ".tar.gz",
@@ -119,6 +119,13 @@ Persons := [
     WWWHome       := "https://tomcontileslie.com/"),
 
   rec(
+    LastName      := "Downie",
+    FirstNames    := "Kieran",
+    IsAuthor      := true,
+    IsMaintainer  := false,
+    Email         := "kieran.downie@hotmail.com"),
+
+  rec(
     LastName      := "Edwards",
     FirstNames    := "Joseph",
     IsAuthor      := true,
@@ -169,6 +176,13 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := false,
     Email         := "trf1@st-andrews.ac.uk"),
+
+  rec(
+    LastName      := "Giacomelli",
+    FirstNames    := "Rocco",
+    IsAuthor      := true,
+    IsMaintainer  := false,
+    Email         := "roccogiacomelli@gmail.com"),
 
   rec(
     LastName      := "Ham",
