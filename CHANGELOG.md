@@ -4,6 +4,27 @@ Copyright © 2011-2026 [James D. Mitchell][] et al.
 
 Licensing information can be found in the `LICENSE` file.
 
+## Version 5.8.0 (released 15/12/2026)
+
+## What's Changed
+* Remove deprecated pkgname flag to Autodoc by @mtorpey in https://github.com/semigroups/Semigroups/pull/1227
+* Fix typo in the GPL license notice by @fingolfin in https://github.com/semigroups/Semigroups/pull/1240
+* Use `IsComponentObjectRep` in `Objectify` with a record by @Joseph-Edwards in https://github.com/semigroups/Semigroups/pull/1242
+* Fix uniform random pperm by @james-d-mitchell in https://github.com/semigroups/Semigroups/pull/1245
+* Update and fix some links by @Joseph-Edwards in https://github.com/semigroups/Semigroups/pull/1244
+* Add full domain partition monoid (generators) by @kpd-0 in https://github.com/semigroups/Semigroups/pull/1229
+* Bump libsemigroups -> v3.6.2 by @james-d-mitchell in https://github.com/semigroups/Semigroups/pull/1250
+* freeband: add method for `OnePseudoInverse` by @iortas in https://github.com/semigroups/Semigroups/pull/1232
+* Add `PowerSemigroup` by @William-Kenyon in https://github.com/semigroups/Semigroups/pull/1230
+* Fix typo in the GPL license notice by @fingolfin in https://github.com/semigroups/Semigroups/pull/1251
+* Make isorms.tst independent of how GAP prints groups by @fingolfin in https://github.com/semigroups/Semigroups/pull/1252
+
+## New Contributors
+* @kpd-0 made their first contribution in https://github.com/semigroups/Semigroups/pull/1229
+* @iortas made their first contribution in https://github.com/semigroups/Semigroups/pull/1232
+
+**Full Changelog**: https://github.com/semigroups/Semigroups/compare/v5.7.0...v5.8.0
+
 ## Version 5.7.1 (released 11/11/2026)
 
 * Remove deprecated pkgname flag to Autodoc by @mtorpey in https://github.com/semigroups/Semigroups/pull/1227
