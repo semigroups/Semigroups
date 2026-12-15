@@ -68,6 +68,7 @@
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X8444092A7967A029">7.3-9 PlanarPartitionMonoid</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X7F208DC584C0B9D1">7.3-10 ModularPartitionMonoid</a></span>
 <span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X7C82B25F8441928E">7.3-11 ApsisMonoid</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap7_mj.html#X8353699781A89067">7.3-12 FullDomainPartitionMonoid</a></span>
 </div></div>
 <div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap7_mj.html#X874C945E7C61A969">7.4 <span class="Heading">
       Standard PBR semigroups
@@ -853,6 +854,22 @@ true
 945
 <span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SingularCrossedApsisMonoid(4, 6);</span>
 &lt;regular bipartition *-semigroup ideal of degree 6 with 1 generator&gt;</pre></div>
+
+<p><a id="X8353699781A89067" name="X8353699781A89067"></a></p>
+
+<h5>7.3-12 FullDomainPartitionMonoid</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FullDomainPartitionMonoid</code>( <var class="Arg">n</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns: A full domain partition monoid.</p>
+
+<p>If <var class="Arg">n</var> is a non-negative integer, then <code class="code">FullDomainPartitionMonoid</code> returns the full domain partition monoid of degree <var class="Arg">n</var>. The <em>full domain partition monoid</em> is the subsemigroup of the partition monoid consisting of all bipartitions with their domain equal to <code class="code">[1 .. n]</code> (the domain of a bipartition is defined in Chapter <a href="chap3_mj.html#X7C18DB427C9C0917"><span class="RefLink">3</span></a>, see <code class="func">DomainOfBipartition</code> (<a href="chap3_mj.html#X8657EE2B79E1DD02"><span class="RefLink">3.5-11</span></a>)), as described in <a href="chapBib_mj.html#biBCarrollEastFresacher2026">[CEF26]</a>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := FullDomainPartitionMonoid(5);</span>
+&lt;bipartition monoid of degree 5 with 4 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(S);</span>
+19921</pre></div>
 
 <p><a id="X874C945E7C61A969" name="X874C945E7C61A969"></a></p>
 

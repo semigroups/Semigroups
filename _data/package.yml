@@ -1,7 +1,7 @@
 name: Semigroups
-version: "5.7.1"
+version: "5.8.0"
 license: "GPL-3.0-or-later"
-date: 2026-11-11
+date: 2026-12-15
 description: |
     A package for semigroups and monoids
 
@@ -18,6 +18,8 @@ authors:
       url: https://reinisc.id.lv/
     - name: Tom Conti-Leslie
       url: https://tomcontileslie.com/
+    - name: Kieran Downie
+      url: mailto:kieran.downie@hotmail.com
     - name: Joseph Edwards
       url: https://joseph-edwards.github.io/
     - name: Attila Egri-Nagy
@@ -30,6 +32,8 @@ authors:
       url: mailto:ffloresbrito@gmail.com
     - name: Tillman Froehlich
       url: mailto:trf1@st-andrews.ac.uk
+    - name: Rocco Giacomelli
+      url: mailto:roccogiacomelli@gmail.com
     - name: Nick Ham
       url: https://n-ham.github.io
     - name: Robert Hancock
@@ -133,7 +137,7 @@ packageinfo: https://semigroups.github.io/Semigroups/PackageInfo.g
 
 downloads:
     - name: .tar.gz
-      url: https://github.com/semigroups/Semigroups/releases/download/v5.7.1/semigroups-5.7.1.tar.gz
+      url: https://github.com/semigroups/Semigroups/releases/download/v5.8.0/semigroups-5.8.0.tar.gz
 
 abstract: |
     
@@ -168,9 +172,9 @@ keywords: |
     transformation semigroups, partial permutations, inverse semigroups, Green's relations, free inverse semigroup, partition monoid, bipartitions, Rees matrix semigroups.
 citeas: |
     <p class='BibEntry'>
-    [<span class='BibKey'>MABBCCEEEEBFHHHJJKLNKKKPPPRRRSSSSSSSTTWWWWYYZ26</span>]   <b class='BibAuthor'>Mitchell, J., Anagnostopoulou-Merkouri, M., Breuer, T., Burrell, S., Cirpons, R., Conti-Leslie, T., Edwards, J., Egri-Nagy, A., Engelhardt, J., Elliott, L., Flores Brito, F., Froehlich, T., Ham, N., Hancock, R., Horn, M., Jefferson, C., Jonusas, J., Kenyon, W., Levine, A., Nagpal, C., Konovalov, O., Konstantinidi, A., Kwon, H., Pasechnik, D. V., Peresse, Y., Pfeiffer, M., Ragavan, P., Ruiz, J. D., Russell, C., Schmidt, J., Siccha, S., Smith, F., Spiers, B., Sullivan, J., Swent, J., Sullivan, J., Thiéry, N., Tsalakou, M., Ward, J., Wensley, C., Whyte, M., Wilson, W. A., Yang, T., Young, M. and Zickgraf, F.</b>,
+    [<span class='BibKey'>MABBCCDEEEEBFGHHHJJKLNKKKPPPRRRSSSSSSSTTWWWWYYZ26</span>]   <b class='BibAuthor'>Mitchell, J., Anagnostopoulou-Merkouri, M., Breuer, T., Burrell, S., Cirpons, R., Conti-Leslie, T., Downie, K., Edwards, J., Egri-Nagy, A., Engelhardt, J., Elliott, L., Flores Brito, F., Froehlich, T., Giacomelli, R., Ham, N., Hancock, R., Horn, M., Jefferson, C., Jonusas, J., Kenyon, W., Levine, A., Nagpal, C., Konovalov, O., Konstantinidi, A., Kwon, H., Pasechnik, D. V., Peresse, Y., Pfeiffer, M., Ragavan, P., Ruiz, J. D., Russell, C., Schmidt, J., Siccha, S., Smith, F., Spiers, B., Sullivan, J., Swent, J., Sullivan, J., Thiéry, N., Tsalakou, M., Ward, J., Wensley, C., Whyte, M., Wilson, W. A., Yang, T., Young, M. and Zickgraf, F.</b>,
      <i class='BibTitle'>Semigroups, A package for semigroups and monoids,
-             Version 5.7.1</i>
+             Version 5.8.0</i>
      (<span class='BibYear'>2026</span>)<br />
     (<span class='BibNote'>GAP package</span>),
     <span class='BibHowpublished'><a href="https://semigroups.github.io/Semigroups">https://semigroups.github.io/Semigroups</a></span>.
@@ -182,23 +186,23 @@ bibtex: |
       author =           {Mitchell,                    J.                    and
                           Anagnostopoulou\texttt{\symbol{45}}Merkouri,   M.  and
                           Breuer,  T.  and  Burrell,  S.  and  Cirpons,  R.  and
-                          Conti\texttt{\symbol{45}}Leslie,  T.  and  Edwards, J.
-                          and  Egri\texttt{\symbol{45}}Nagy,  A. and Engelhardt,
-                          J.   and  Elliott,  L.  and  {Flores  Brito},  F.  and
-                          Froehlich, T. and Ham, N. and Hancock, R. and Horn, M.
-                          and  Jefferson,  C. and Jonusas, J. and Kenyon, W. and
-                          Levine,  A.  and  Nagpal,  C.  and  Konovalov,  O. and
-                          Konstantinidi,  A.  and  Kwon, H. and Pasechnik, D. V.
-                          and  Peresse,  Y. and Pfeiffer, M. and Ragavan, P. and
-                          Ruiz,  J.  D.  and  Russell,  C.  and  Schmidt, J. and
-                          Siccha,  S. and Smith, F. and Spiers, B. and Sullivan,
-                          J.  and Swent, J. and Sullivan, J. and Thi{\a'e}ry, N.
-                          and  Tsalakou,  M.  and  Ward,  J. and Wensley, C. and
-                          Whyte, M. and Wilson, W. A. and Yang, T. and Young, M.
-                          and Zickgraf, F.},
+                          Conti\texttt{\symbol{45}}Leslie, T. and Downie, K. and
+                          Edwards,  J.  and Egri\texttt{\symbol{45}}Nagy, A. and
+                          Engelhardt,  J. and Elliott, L. and {Flores Brito}, F.
+                          and  Froehlich,  T. and Giacomelli, R. and Ham, N. and
+                          Hancock,  R.  and  Horn,  M.  and  Jefferson,  C.  and
+                          Jonusas,  J. and Kenyon, W. and Levine, A. and Nagpal,
+                          C.  and  Konovalov, O. and Konstantinidi, A. and Kwon,
+                          H.  and Pasechnik, D. V. and Peresse, Y. and Pfeiffer,
+                          M. and Ragavan, P. and Ruiz, J. D. and Russell, C. and
+                          Schmidt,  J.  and Siccha, S. and Smith, F. and Spiers,
+                          B. and Sullivan, J. and Swent, J. and Sullivan, J. and
+                          Thi{\a'e}ry,  N.  and  Tsalakou,  M.  and Ward, J. and
+                          Wensley,  C. and Whyte, M. and Wilson, W. A. and Yang,
+                          T. and Young, M. and Zickgraf, F.},
       title =            {{Semigroups},  {A package for semigroups and monoids},
-                          {V}ersion 5.7.1},
-      month =            {Nov},
+                          {V}ersion 5.8.0},
+      month =            {Dec},
       year =             {2026},
       note =             {GAP package},
       howpublished =     {\href        {https://semigroups.github.io/Semigroups}
@@ -208,6 +212,6 @@ bibtex: |
                           inverse  semigroups;  Green's  relations; free inverse
                           semigroup; partition monoid; bipartitions; Rees matrix
                           semigroups},
-      printedkey =       {MABBCCEEEEBFHHHJJKLNKKKPPPRRRSSSSSSSTTWWWWYYZ26}
+      printedkey =       {MABBCCDEEEEBFGHHHJJKLNKKKPPPRRRSSSSSSSTTWWWWYYZ26}
     }
 
