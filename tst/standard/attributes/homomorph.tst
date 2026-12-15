@@ -831,10 +831,19 @@ gap> hom := SemigroupHomomorphismByFunction(g, h,
 > function(x) if SignPerm(x) = -1 then return (1, 2); else return ();fi;end);
 <semigroup of size 24, with 2 generators> -> 
 <semigroup of size 6, with 2 generators>
+gap> IsNonSPGeneralMapping(hom);
+false
 gap> ImagesSource(hom);
 [ (), (1,2) ]
 gap> Image(hom, (1, 2, 3, 4));
 (1,2)
+gap> PreImagesRepresentative(hom, (1, 2)) ^ hom;
+(1,2)
+gap> PreImagesRepresentative(hom, (1, 2, 3));
+fail
+gap> hom := SemigroupHomomorphismByFunctionNC(g, g, IdFunc);;
+gap> PreImagesRepresentative(hom, (1, 2, 3));
+(1,2,3)
 gap> hom := SemigroupIsomorphismByFunction(g, h, x -> (), IdFunc);
 fail
 
@@ -907,7 +916,7 @@ true
 gap> PreImageElm(hom1, imgs[1]);
 Error, <map> must be injective and surjective
 gap> PreImagesRepresentative(hom1, imgs[1]);
-Error, no default method for s.p. general mapping
+Transformation( [ 2, 1, 5, 1, 5 ] )
 gap> PreImagesSet(hom1, [imgs[1]]);
 [ Transformation( [ 2, 1, 5, 1, 5 ] ) ]
 gap> PreImage(hom1);

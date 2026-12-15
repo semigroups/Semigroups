@@ -233,8 +233,7 @@ function(S, T, f)
   if not RespectsMultiplication(map) then
     return fail;
   fi;
-  SetFilterObj(map, IsSemigroupHomomorphismByFunction);
-  return map;
+  return SemigroupHomomorphismByFunctionNC(S, T, f);
 end);
 
 InstallMethod(SemigroupIsomorphismByFunction,
@@ -397,6 +396,17 @@ if not IsIdenticalObj(PreImagesRepresentative, PreImagesRepresentativeNC) then
   [IsSemigroupHomomorphismByImages, IsMultiplicativeElement],
   SEMIGROUPS.PreImagesRepresentativeSHBI);
 fi;
+
+InstallMethod(PreImagesRepresentativeNC,
+"for a semigroup homom. by function and an element in the image",
+[IsSemigroupHomomorphismByFunction, IsMultiplicativeElement],
+function(hom, x)
+  if IsMappingByFunctionWithInverseRep(hom) then
+    # the library method uses the inverse function
+    TryNextMethod();
+  fi;
+  return First(Source(hom), y -> hom!.fun(y) = x);
+end);
 
 InstallMethod(ImagesRepresentative,
 "for a semigroup homom. by images and an element in the source",
