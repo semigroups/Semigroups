@@ -93,7 +93,7 @@ gap> CanonicalMultiplicationTablePerm(S);
     <Description>
       This function returns a multiplication table of a semigroup
       isomorphic to the semigroup <A>S</A>. <C>CanonicalMultiplicationTable</C>
-      returns a multiplication that is canonical, in the sense that if two
+      returns a multiplication table that is canonical, in the sense that if two
       semigroups <C>S</C> and <C>T</C> are isomorphic, then the return values
       of <C>CanonicalMultiplicationTable</C> are equal. <P/>
 
@@ -138,7 +138,7 @@ gap> CanonicalMultiplicationTable(S);
     <Description>
       This function returns the lex-least multiplication table of a semigroup
       isomorphic to the semigroup <A>S</A>. <C>SmallestMultiplicationTable</C>
-      returns the lex-least multiplication of any semigroup isomorphic to
+      returns the lex-least multiplication table of any semigroup isomorphic to
       <A>S</A>.
 
       Due to the high complexity of computing the smallest multiplication table

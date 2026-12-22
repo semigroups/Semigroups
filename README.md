@@ -80,14 +80,14 @@ Both [orb][] and [Semigroups][] perform better when [orb][] is compiled, so comp
     * `make`
 
   If [pkg-config][] has `/foo/bar` among its default locations, then
-  `PKG_CONFIG_PATH=/foo/bar/lib/pkgconfig` part above may be omitted).
+  the `PKG_CONFIG_PATH=/foo/bar/lib/pkgconfig` part above may be omitted.
 
   If you are using GCC to compile [Semigroups][], then version 5.0 or higher is
   required. Trying to compile [Semigroups][] with an earlier version of GCC will
   result in an error at compile time.  [Semigroups][] supports GCC version 5.0 or
   higher, and clang version 5.0 or higher.
 
-  Further information about this step can be found in manual section entitled
+  Further information about this step can be found in the manual section entitled
   “Compiling the kernel module”.
 
 * start GAP in the usual way.

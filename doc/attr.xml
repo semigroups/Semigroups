@@ -738,7 +738,7 @@ true]]></Example>
     Rees 0-matrix semigroup isomorphic to the principal factor of <A>D</A>; see
     <Ref Func="ReesZeroMatrixSemigroup" BookName="ref"/>. In this case,
     <C>IsomorphismReesMatrixSemigroup</C> and
-    <C>IsomorphismReesZeroMatrixSemigroup</C> returns an error.<P/>
+    <C>IsomorphismReesZeroMatrixSemigroup</C> return an error.<P/>
 
     <C>InjectionNormalizedPrincipalFactor</C> returns the composition of
     <C>InjectionPrincipalFactor</C> with <Ref Attr="RZMSNormalization"/> or
@@ -958,7 +958,7 @@ true]]></Example>
       \sqcup \cdots \sqcup \Lambda_k</M>, and for each <M>l</M> the set
     <M>I_{l}\cup\Lambda_{l}</M> is a connected component of <A>R</A>. Note that
     at most one of <M>I_l</M> and <M>\Lambda_l</M> is possibly empty.  The
-    ordering of the connected components in the result in unspecified.
+    ordering of the connected components in the result is unspecified.
 <Example><![CDATA[
 gap> R := ReesZeroMatrixSemigroup(SymmetricGroup(5),
 > [[(), 0, (1, 3), (4, 5), 0],
@@ -1248,7 +1248,7 @@ Error, the semigroup is not finite]]></Example>
     to some semigroup or monoid containing <A>x</A>.
     <P/>
 
-    An <E>pseudo-inverse</E> of an element <A>x</A> is an element <C>y</C> such
+    A <E>pseudo-inverse</E> of an element <A>x</A> is an element <C>y</C> such
     that <C><A>x</A> * y * <A>x</A> = <A>x</A></C>.
     <P/>
 

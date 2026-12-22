@@ -293,7 +293,7 @@ gap> AsMonoid(S);
     <P/>
 
     Suppose that the first argument <A>filter</A> is <Ref Prop="IsFpSemigroup"
-      BookName = "ref"/>. Then the only other arguments that can be specified
+      BookName = "ref"/>. Then the only other argument that can be specified
     is (and this argument is also optional):
     <List>
       <Mark>number of generators</Mark>

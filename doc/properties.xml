@@ -13,7 +13,7 @@
     <Prop Name="IsRectangularGroup" Arg="S"/>
     <Returns><K>true</K> or <K>false</K>.</Returns>
     <Description>
-      A semigroup is <E>rectangular group</E> if it is the direct product of a
+      A semigroup is a <E>rectangular group</E> if it is the direct product of a
       group and a rectangular band. Or equivalently, if it is orthodox and simple.
 
       <Example><![CDATA[
@@ -469,7 +469,7 @@ true]]></Example>
     <Description>
     <C>IsLeftSimple</C> and <C>IsRightSimple</C> return <K>true</K> if the
     semigroup <A>S</A> has only one &L;-class or one &R;-class,
-    respectively, and returns <K>false</K> if it has more than one. <P/>
+    respectively, and return <K>false</K> if it has more than one. <P/>
 
     An inverse semigroup is left simple if and only if it is right simple if
     and only if it is a group; see <Ref Prop="IsGroupAsSemigroup"/>.
@@ -1043,7 +1043,7 @@ Transformation( [ 8, 8, 8, 8, 5, 8, 8, 8 ] )]]></Example>
       <C>IsZeroSimpleSemigroup</C> returns <K>true</K> if the semigroup
       <A>S</A> is 0-simple and <K>false</K> if it is not.<P/>
 
-      A semigroup is a <E>0-simple</E> if it has no two-sided ideals other than
+      A semigroup is <E>0-simple</E> if it has no two-sided ideals other than
       itself and the set containing the zero element; see also <Ref
         Attr = "MultiplicativeZero"/>. An inverse semigroup is 0-simple if and
       only if it is a Brandt semigroup; see <Ref Prop = "IsBrandtSemigroup"/>.

@@ -48,7 +48,7 @@ gap> stz := StzPresentation(S);
         Sect="Changing Tietze transformation objects"/>).
       <P/>
 
-      When a <C>IsStzPresentation</C> object <A>stz</A> is created from an fp
+      When an <C>IsStzPresentation</C> object <A>stz</A> is created from an fp
       semigroup <C>s</C> using <C>stz := StzPresentation(s)</C>, the generators
       and relations of <A>stz</A> are initially equal to the generators and
       relations of <C>s</C>. However, as the Stz object <A>stz</A> is modified,
@@ -618,7 +618,7 @@ gap> RelationsOfStzPresentation(stz);
       <A>stz</A> and <A>side</A> is either <C>1</C> or <C>2</C>, then
       <C>StzSubstituteRelation</C> will perform a sequence of Tietze
       transformations in order to replace, for the <A>index</A>th relation (say
-      <C>[u, v]</C>), to replace all instances of the <A>side</A>th word of the
+      <C>[u, v]</C>), all instances of the <A>side</A>th word of the
       relation in all other relations by the other side (so, for
       <C><A>side</A>=1</C>, all instances of <C>u</C> in all other relations of
       <A>stz</A> are replaced by <C>v</C>). This requires two Tietze
@@ -737,9 +737,9 @@ gap> StzPrintRelations(stz);
     <Oper Name="StzPrintGenerators" Arg="stz[, list]"/>
     <Description>
       If <A>stz</A> is an <Ref Oper="StzPresentation"/> object and <A>list</A>
-      is a list of positive integers, then <C>StzPrintGenerators</C> for each
+      is a list of positive integers, then <C>StzPrintGenerators</C> prints for each
       <A>i</A> in <A>list</A> the <A>i</A>th generator and the number of
-      occurrences of that generator in the relations is printed to the
+      occurrences of that generator in the relations to the
       screen.<P/>
 
       If <A>list</A> is not specified then <C>StzPrintGenerators</C> prints all

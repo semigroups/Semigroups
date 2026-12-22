@@ -61,7 +61,7 @@ rec( Congruence := rec( add_pair := function( arg1, arg2, arg3 ) ... end,
 the component `Congruence` is itself a record whose components are bound to GAP
 functions for each one of the member functions declared by `GAPBIND14_CLASS_MEM_FN` or 
 `GAPBIND14_CONSTRUCTOR_OVERLOAD`. The following GAP code can then be used to
-create C++ object of type ``libsemigroups::Congruence`` and interact with them:
+create C++ objects of type ``libsemigroups::Congruence`` and interact with them:
 
 ```gap
 # where C is a belongs to IsCongruenceByGeneratingPairsRep

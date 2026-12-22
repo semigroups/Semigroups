@@ -143,7 +143,7 @@
     removing a relation, adding a generator, and removing a generator, with
     particular conditions on what can be added/removed in order to maintain
     structure.  More details on each transformation and its arguments and
-    conditions is given in each entry below.  In addition to the four
+    conditions are given in each entry below.  In addition to the four
     elementary transformations, there is an additional function
     <C>StzSubstituteRelation</C> which applies multiple Tietze transformations
     in sequence.

@@ -485,7 +485,7 @@ Error, the argument (a bipartition) does not define a partial perm]]></Example>
       <A>x</A>, this function returns a block bijection corresponding to
       <A>x</A>. This block bijection has the same non-singleton classes as
       <C>g := AsBipartition(<A>x</A>, <A>n</A>)</C> and one additional class
-      which is the union the singleton classes of <C>g</C>.
+      which is the union of the singleton classes of <C>g</C>.
       <P/>
 
       If the optional second argument <A>n</A> is not present, then the maximum

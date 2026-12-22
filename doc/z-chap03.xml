@@ -218,7 +218,7 @@
    It  is  possible that a bipartition can be represented as another
   type  of object, or that another type of &GAP; object can be represented as a
   bipartition. In this section, we describe the functions in the &SEMIGROUPS;
-  package for changing the representation of bipartition, or for changing the
+  package for changing the representation of a bipartition, or for changing the
   representation of another type of object to that of a bipartition.<P/>
 
   The  operations
@@ -345,7 +345,7 @@
     It is possible to create inverse semigroups and monoids of bipartitions
     using <Ref Func = "InverseSemigroup" BookName = "ref"/> and <Ref Func =
       "InverseMonoid" BookName = "ref"/> when the argument is a collection of
-    block bijections or partial perm bipartions; see <Ref Prop =
+    block bijections or partial perm bipartitions; see <Ref Prop =
       "IsBlockBijection"/> and <Ref Prop = "IsPartialPermBipartition"/>.
 
     Note that every bipartition semigroup in &SEMIGROUPS; is finite.

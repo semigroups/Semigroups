@@ -96,7 +96,7 @@
       Section <Ref Sect = "Options when creating semigroups"/>.<P/>
 
       A semigroup to which the Froidure-Pin Algorithm can be applied in
-      &SEMIGROUPS; satisfy <Ref Prop="CanUseFroidurePin"/>.  Every acting
+      &SEMIGROUPS; satisfies <Ref Prop="CanUseFroidurePin"/>.  Every acting
       semigroup in &SEMIGROUPS; satisfies <Ref Prop="CanUseFroidurePin"/>
       and the Froidure-Pin Algorithm is used to compute certain properties or
       attributes.
@@ -233,7 +233,7 @@
         might be desirable to disable the more sophisticated methods for acting
         semigroups.  If this is the case, then the value of this component can
         be set <K>false</K> when the semigroup is created.  Following this none
-        of the special methods for acting semigroup will be used to compute
+        of the special methods for acting semigroups will be used to compute
         anything about the semigroup.
       </Item>
 
@@ -244,7 +244,7 @@
         semigroup, then this component can be set to <K>true</K>. In this case,
         <C>S</C> knows it is a regular semigroup and can take advantage of the
         methods for regular semigroups in &SEMIGROUPS;. It is usually much more
-        efficient to compute with a regular semigroup that to compute with a
+        efficient to compute with a regular semigroup than to compute with a
         non-regular semigroup.<P/>
 
         If this option is set to <K>true</K> when the semigroup being defined
@@ -382,7 +382,7 @@ true]]></Log>
 
      The operation <Ref Oper = "IsomorphismMonoid"/> can be used to return an
      isomorphism from a semigroup which is mathematically a monoid (but does not
-     below to the category of monoids in &GAP; <Ref Filt = "IsMonoid" BookName
+     belong to the category of monoids in &GAP; <Ref Filt = "IsMonoid" BookName
        = "ref"/>) into a monoid. This is the primary purpose of the operation
      <Ref Oper = "IsomorphismMonoid"/>. Either
      <Ref Oper = "IsomorphismSemigroup"/> or <Ref Oper = "IsomorphismMonoid"/>

@@ -65,7 +65,7 @@
       <Mark>Part IV: the structure of a semigroup or monoid</Mark>
       <Item>
         the functionality for determining various structural properties of a
-        given semigroup or monoid are described in Chapters <Ref Chap =
+        given semigroup or monoid is described in Chapters <Ref Chap =
           "Ideals"/>, <Ref Chap = "Green's relations"/>, <Ref Chap =
             "Attributes and operations for semigroups"/>, and <Ref Chap =
               "Properties of semigroups"/>.

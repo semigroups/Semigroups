@@ -30,7 +30,7 @@ reports. We would like to make the contributing process as easy as possible.
 
 Bugfixes and technical changes should be made in branches off the next release
 branch, in a fork of the repository.  Releases are currently made from
-`stable-3.1` branch.  If there is more than one open branch with this type of
+the `stable-3.1` branch.  If there is more than one open branch with this type of
 name, then please use the lowest numbered such branch.
 
 New features should be developed in branches off the `master` branch, in
@@ -52,7 +52,7 @@ Before asking us to merge your code please ensure that:
 * continuation of lines containing `if`, `for`, `while` should be indented by
   an extra 2 spaces
 * continuation of lines containing an opening bracket but not the matching
-  closed bracket should be indented so that the content of the next line is
+  closing bracket should be indented so that the content of the next line is
   aligned with the opening bracket. 
 * no tabs
 * no trailing whitespace
@@ -79,7 +79,7 @@ Before asking us to merge your code please ensure that:
   argument, found [something else]")`.
 * functions and variables which will be unbound after they are read must have
  an underscore '_' at the start.
-* non-user operations must start SEMIGROUPS_
+* non-user operations must start with SEMIGROUPS_
 * other non-user functions, variables etc should be stored inside the
  SEMIGROUPS global record (so that they do not pollute GAP with lots of
  internal names of functions). Remember that record look up can be expensive so

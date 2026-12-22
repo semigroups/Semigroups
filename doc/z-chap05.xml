@@ -72,7 +72,7 @@
     </Item>
   </List>
 
-  With the exception of matrices of finite fields, semigroups of matrices in
+  With the exception of matrices over finite fields, semigroups of matrices in
   &SEMIGROUPS; are of the second type described in Section <Ref Sect =
   "Underlying algorithms"/>.  In other words, a version of the Froidure-Pin
   Algorithm <Cite Key = "Froidure1997aa"/> is used to compute semigroups of

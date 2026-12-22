@@ -172,7 +172,7 @@ false]]></Example>
     <Oper Name = "NumberBooleanMat" Arg = "mat"/>
     <Returns>A boolean matrix, or a positive integer.</Returns>
     <Description>
-      These functions implement a bijection from the set of all boolean
+      These functions implement a bijection between the set of all boolean
       matrices of dimension <A>n</A> and the numbers
       <C>[1 .. 2 ^ (<A>n</A> ^ 2)]</C>.
       <P/>
@@ -209,7 +209,7 @@ gap> Display(BooleanMatNumber(27606, 4));
     <Func Name = "NumberBlist" Arg = "blist"/>
     <Returns>A boolean list, or a positive integer.</Returns>
     <Description>
-      These functions implement a bijection from the set of all boolean
+      These functions implement a bijection between the set of all boolean
       lists of length <A>n</A> and the numbers <C>[1 .. 2 ^ <A>n</A>]</C>.
       <P/>
 
@@ -290,7 +290,7 @@ gap> BlistNumber(2, 10);
           <P/>
 
           If the optional argument <A>n</A> is not present, then the default
-          value of the maximum of degree and the codegree of <A>x</A>
+          value of the maximum of the degree and the codegree of <A>x</A>
           is used.
         </Item>
 
