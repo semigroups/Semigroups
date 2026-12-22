@@ -294,7 +294,7 @@ gap> GreensRClasses(D);
         <A>X</A> can be a semigroup, &R;-class, &L;-class, or &D;-class.
       </Item>
       <Item>
-        If <A>R</A> is a <A>IxJ</A> Rees matrix semigroup or a Rees 0-matrix
+        If <A>R</A> is an <A>IxJ</A> Rees matrix semigroup or a Rees 0-matrix
         semigroup, and <A>i</A> and <A>j</A> are integers of the corresponding
         index sets, then <C>GreensHClassOfElement</C> returns the &H;-class in
         row <A>i</A> and column <A>j</A>.
@@ -579,7 +579,7 @@ gap> Idempotents(S, 0);
       <P/>
 
       The function <C>IsRegularDClass</C> produces the same output as the
-      &GAP; library functions with the same name; see
+      &GAP; library function with the same name; see
       <Ref Oper="IsRegularDClass" BookName="ref"/>.
 
       <Example><![CDATA[

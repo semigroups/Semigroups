@@ -25,7 +25,7 @@
       If the optional argument <A>onlynew</A> is present, it should be
       <K>true</K> or <K>false</K>. If <A>onlynew</A> is <K>true</K>, then
       <A>val</A> will only be checked against new points in <A>o</A>. Otherwise,
-      every point in the <A>o</A>, not only the new ones, is considered.
+      every point in <A>o</A>, not only the new ones, is considered.
     </Description>
   </ManSection>
 <#/GAPDoc>
@@ -263,7 +263,7 @@ gap> Position(o, last);
     graph, that is, the options <C>schreier</C> and <C>orbitgraph</C> must have
     been set to <K>true</K> during the creation of the orbit, <A>m</A> must be
     the number of a strongly connected component of <A>orb</A>, and <C>nr</C>
-    must be the number of a point in  the  <A>m</A>th strongly connect
+    must be the number of a point in  the  <A>m</A>th strongly connected
     component of <A>orb</A>. <P/>
 
     This operation traces the result of <Ref

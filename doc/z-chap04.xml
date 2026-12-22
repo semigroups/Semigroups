@@ -14,7 +14,7 @@
   It is possible to change the representation from bipartition to PBR, and from
   PBR to bipartition, when appropriate; see Section
   <Ref Sect = "Changing the representation of a PBR"/> for more
-  details. The reason for this distinct is largely historical, bipartition
+  details. The reason for this distinction is largely historical, bipartitions
   appeared in the literature, and in the &SEMIGROUPS; package, before PBRs.
 
   <!-- TODO(later) fill in more details here. -->
@@ -52,7 +52,7 @@
     It  is  possible that a PBR can be represented as another type  of object,
     or that another type of &GAP; object can be represented as a PBR. In this
     section, we describe the functions in the &SEMIGROUPS; package for changing
-    the representation of PBR, or for changing the representation of another
+    the representation of a PBR, or for changing the representation of another
     type of object to that of a PBR.
     <P/>
 
@@ -88,7 +88,7 @@
         <Index Key = "&lt;"><C>&lt;</C> (for PBRs)</Index>
         returns <K>true</K> if the degree of <A>x</A> is less than the degree
         of <A>y</A>, or the degrees are equal and the out-neighbours of
-        <A>x</A> (as a list of list of positive integers) is lexicographically
+        <A>x</A> (as a list of lists of positive integers) is lexicographically
         less than the out-neighbours of <A>y</A>.
       </Item>
       <Mark><C><A>x</A> = <A>y</A></C></Mark>

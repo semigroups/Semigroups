@@ -215,7 +215,7 @@ gap> ExtRepOfObj(x);
     <Returns>A PBR, or a positive integer.</Returns>
 
     <Description>
-      These functions implement a bijection from the set of all PBRs of
+      These functions implement a bijection between the set of all PBRs of
       degree <A>n</A> and the numbers <C>[1 .. 2 ^ (4 * <A>n</A> ^ 2)]</C>.
       <P/>
 
@@ -513,7 +513,7 @@ gap> Number(FullPBRMonoid(1), IsPermPBR);
           <A>x</A>.<P/>
 
           If the optional second argument <A>n</A> is not specified, then
-          degree of the bipartition <A>x</A> is used by default.
+          the degree of the bipartition <A>x</A> is used by default.
         </Item>
 
         <Mark>boolean matrices</Mark>
@@ -523,7 +523,7 @@ gap> Number(FullPBRMonoid(1), IsPermPBR);
           corresponding to <A>x</A> with degree <A>n</A>.
 
           If the optional second argument <A>n</A> is not specified, then
-          dimension of the boolean matrix <A>x</A> is used by default.
+          the dimension of the boolean matrix <A>x</A> is used by default.
         </Item>
 
         <Mark>transformations, partial perms, permutations</Mark>

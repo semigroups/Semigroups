@@ -392,7 +392,7 @@ gap> RC := RightCosetsOfInverseSemigroup(S, T);
     which is less than <C>x</C> (with respect to the natural partial order),
     but is not equal to <C>x</C>.<P/>
 
-    The returned list of elements of <A>H</A> describe a subgroup of <A>H</A>.
+    The returned list of elements of <A>H</A> describes a subgroup of <A>H</A>.
   <Example><![CDATA[
 gap> S := SymmetricInverseSemigroup(3);
 <symmetric inverse monoid of degree 3>

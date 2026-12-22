@@ -25,7 +25,7 @@
       or <Ref Attr="IteratorOfRightCongruences" Label="for a semigroup"/>
     </Item>
     <Item>
-      Wang pairs -- only for graph inverse semigroup
+      Wang pairs -- only for graph inverse semigroups
     </Item>
   </List>
 
@@ -160,7 +160,7 @@
     </Alt><P/>
 
     The congruences of a Rees 0-matrix semigroup are in 1-1 correspondence with
-    the <E>linked triple</E>, which is a triple of the form <C>[N, S, T]</C> where:
+    the <E>linked triples</E>, which are triples of the form <C>[N, S, T]</C> where:
 
     <List>
       <Item>

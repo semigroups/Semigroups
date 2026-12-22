@@ -72,7 +72,7 @@ gap> hom := SemigroupHomomorphismByImages(S, J, gens, imgs);
       A semigroup isomorphism, or <K>fail</K>.
     </Returns>
     <Description>
-      <C>SemigroupIsomorphismByImages</C> attempts to construct a
+      <C>SemigroupIsomorphismByImages</C> attempts to construct an
       isomorphism from the semigroup <A>S</A> to the semigroup <A>T</A>,
       by mapping the <C>i</C>-th element of <A>gens</A> to the <C>i</C>-th
       element of <A>imgs</A>. If this mapping corresponds to an isomorphism,

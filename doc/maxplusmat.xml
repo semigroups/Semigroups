@@ -147,7 +147,7 @@ gap> ThresholdTropicalMatrix(mat);
       <M>t = t + p</M>.
       <P/>
 
-      If <A>mat</A> is a ntp matrix (i.e. belongs to the category <Ref
+      If <A>mat</A> is an ntp matrix (i.e. belongs to the category <Ref
         Filt = "IsNTPMatrix"/>), then <C>ThresholdNTPMatrix</C> and
       <C>PeriodNTPMatrix</C> return the threshold and period of the underlying
       semiring, respectively.
@@ -303,7 +303,7 @@ Matrix(IsMaxPlusMatrix, [[-infinity, 0, -infinity],
     <Oper Name = "RadialEigenvector" Arg = "mat"/>
     <Returns>A vector.</Returns>
     <Description>
-      If <A>mat</A> is a <C>n</C> by <C>n</C> max-plus matrix (i.e. belongs to
+      If <A>mat</A> is an <C>n</C> by <C>n</C> max-plus matrix (i.e. belongs to
       the category <Ref Filt = "IsMaxPlusMatrix"/>), then
       <C>RadialEigenvector</C> returns an eigenvector corresponding to the
       eigenvalue equal to the spectral radius of <A>mat</A>. This method
