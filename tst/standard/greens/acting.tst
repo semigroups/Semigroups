@@ -1632,7 +1632,7 @@ gap> x := Matrix(GF(2 ^ 2), [[0 * Z(2), Z(2) ^ 0, 0 * Z(2), 0 * Z(2)],
 gap> L := LClass(S, x);
 <Green's L-class: <matrix object of dimensions 4x4 over GF(2^2)>>
 gap> RhoOrbStabChain(L);
-<matrix group of size 2961100800 with 4 generators>
+<matrix group of size 2961100800 with 3 generators>
 
 # SchutzenbergerGroup for a D-class of a matrix semigroup
 gap> S := GLM(4, 4); 
@@ -1646,7 +1646,7 @@ gap> x := Matrix(GF(2 ^ 2), [[0 * Z(2), Z(2) ^ 0, 0 * Z(2), 0 * Z(2)], [Z(2 ^
 gap> D := DClass(S, x);
 <Green's D-class: <matrix object of dimensions 4x4 over GF(2^2)>>
 gap> SchutzenbergerGroup(D);
-<matrix group of size 2961100800 with 4 generators>
+<matrix group of size 2961100800 with 3 generators>
 gap> S := Semigroup([Matrix(GF(3), [[Z(3) ^ 0, Z(3) ^ 0], [Z(3), Z(3) ^ 0]]),
 >  Matrix(GF(3), [[Z(3) ^ 0, Z(3) ^ 0], [0 * Z(3), 0 * Z(3)]])],
 > rec(acting := true));

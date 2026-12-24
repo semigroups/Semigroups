@@ -761,9 +761,14 @@ gap> RhoIdentity(M)(2);
 # Rho/LambdaIdentity, for a matrix over FF semigroup
 gap> S := SLM(2, 2);;
 gap> LambdaIdentity(S)(2);
-[ <a GF2 vector of length 2>, <a GF2 vector of length 2> ]
+<a 2x2 matrix over GF2>
 gap> RhoIdentity(S)(2);
-[ <a GF2 vector of length 2>, <a GF2 vector of length 2> ]
+<a 2x2 matrix over GF2>
+gap> S := GLM(2, 4);;
+gap> BaseDomain(LambdaIdentity(S)(2));
+GF(2^2)
+gap> BaseDomain(RhoIdentity(S)(2));
+GF(2^2)
 
 # LambdaPerm
 

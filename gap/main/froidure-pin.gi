@@ -310,6 +310,15 @@ function(S)
   return EnumeratorCanonical(S){IdempotentsSubset(S, [1 .. Size(S)])};
 end);
 
+# Matrices over different fields can be equal, but only those with the same base
+# domain as <S> can belong to <S>.
+
+SEMIGROUPS.IsElementOverSameDomain := function(S, x)
+  return FamilyObj(x) = ElementsFamily(FamilyObj(S))
+    and (not IsMatrixOverFiniteFieldSemigroup(S)
+         or BaseDomain(x) = BaseDomain(S));
+end;
+
 InstallMethod(PositionCanonical,
 "for a semigroup with CanUseGapFroidurePin, generators, and mult. elt",
 [CanUseGapFroidurePin and HasGeneratorsOfSemigroup,
@@ -317,7 +326,7 @@ InstallMethod(PositionCanonical,
 function(S, x)
   local fp, ht, nr, val, limit, pos;
 
-  if FamilyObj(x) <> ElementsFamily(FamilyObj(S)) then
+  if not SEMIGROUPS.IsElementOverSameDomain(S, x) then
     return fail;
   fi;
 
@@ -354,7 +363,7 @@ InstallMethod(PositionOp,
 "for a semigroup with CanUseGapFroidurePin, multi. element, zero cyc",
 [CanUseGapFroidurePin, IsMultiplicativeElement, IsZeroCyc],
 function(S, x, _)
-  if FamilyObj(x) <> ElementsFamily(FamilyObj(S)) then
+  if not SEMIGROUPS.IsElementOverSameDomain(S, x) then
     return fail;
   fi;
   return HTValue(GapFroidurePin(S).ht, x);
@@ -365,7 +374,7 @@ InstallMethod(PositionSortedOp,
 [CanUseGapFroidurePin and HasGeneratorsOfSemigroup,
  IsMultiplicativeElement],
 function(S, x)
-  if FamilyObj(x) <> ElementsFamily(FamilyObj(S)) then
+  if not SEMIGROUPS.IsElementOverSameDomain(S, x) then
     return fail;
   elif not IsFinite(S) then
     ErrorNoReturn("the 1st argument (a semigroup) is not finite");

@@ -16,7 +16,7 @@
 #@local TestIterator, acting, an, cong, copy, elts, final, first, found, gens
 #@local genslookup, genstoapply, ht, i, left, len, lenindex, list, mat, nr
 #@local nrrules, one, out, parent, pos, prefix, reduced, right, rules, stopper
-#@local suffix, valid, words, x
+#@local suffix, valid, words, x, y
 gap> START_TEST("Semigroups package: standard/main/froidure-pin.tst");
 gap> LoadPackage("semigroups", false);;
 
@@ -316,6 +316,27 @@ gap> S := GraphInverseSemigroup(CycleDigraph(2));
 <infinite graph inverse semigroup with 2 vertices, 2 edges>
 gap> PositionSorted(S, S.1);
 Error, the 1st argument (a semigroup) is not finite
+
+# PositionCanonical, Position, PositionSorted, \in, for a matrix over a subfield
+gap> x := Matrix(GF(9), [[Z(9), 0 * Z(3)], [0 * Z(3), Z(3) ^ 0]]);;
+gap> y := IdentityMatrix(GF(3), 2);;
+gap> S := Monoid(x, rec(acting := false));;
+gap> PositionCanonical(S, y);
+fail
+gap> Position(S, y);
+fail
+gap> PositionSorted(S, y);
+fail
+gap> y in S;
+false
+gap> S := Monoid(x, rec(acting := true));;
+gap> y in S;
+false
+gap> Size(S);
+8
+gap> Enumerate(S);;
+gap> y in S;
+false
 
 # IsEnumerated
 gap> S := Semigroup(FreeBand(2));;

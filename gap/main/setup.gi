@@ -727,11 +727,11 @@ InstallMethod(RhoIdentity, "for a McAlister triple subsemigroup",
 
 InstallMethod(LambdaIdentity, "for a matrix semigroup",
 [IsMatrixOverFiniteFieldSemigroup], S ->
-r -> IdentityMat(r, BaseDomain(Representative(S))));
+r -> IdentityMatrix(BaseDomain(Representative(S)), r));
 
 InstallMethod(RhoIdentity, "for a matrix semigroup",
 [IsMatrixOverFiniteFieldSemigroup], S ->
-r -> IdentityMat(r, BaseDomain(Representative(S))));
+r -> IdentityMatrix(BaseDomain(Representative(S)), r));
 
 # LambdaPerm(S) returns a permutation from two acting semigroup elements with
 # equal LambdaFunc and RhoFunc. This is required to check if one of the two
